@@ -80,6 +80,8 @@ You can also get this skill as a [free download on Gumroad](https://curtistruth.
 
 The [Implementation Delivery Kit for Claude](https://curtistruth.gumroad.com/l/implementation-delivery-kit-claude) is a **paid kit ($49), made by the same author**, Curtis Riddle. It includes this skill and 11 other skills covering steps such as solution blueprints, test cases, and go-live. The free skill here works on its own.
 
+Don't use Claude? We're exploring a web app that does this with no Claude setup. [Join the waitlist](https://notetakerhq.com/requirements-app).
+
 ## License
 
 The files in this repository are available under the [MIT License](LICENSE). The paid kit on Gumroad is sold separately and is not covered by this license.
